@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Mkr2
 {
@@ -10,6 +6,9 @@ namespace Mkr2
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Hello, GitHub!");
+            Console.WriteLine("Student: Tson Danylo");
+            Console.WriteLine("Version: 2.0");
         }
     }
 }
